@@ -1,16 +1,163 @@
-# React + Vite
+# Coffee R Us ☕
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React-based coffee e-commerce application built with React, Vite and JSON Server. Coffee R Us allows customers to browse and search coffee products while administrators manage the product catalogue.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Customer Features
+- Browse available coffee products.
+- Search products by name.
+- Filter products by origin.
+- View product information and prices.
+- Responsive application layout.
 
-## React Compiler
+### Admin Features
+- Add new coffee products.
+- View existing products.
+- Update product information and prices.
+- Delete products from the catalogue.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Technical Features
+- Custom React hook for product management.
+- React hooks including `useState`, `useEffect` and `useCallback`.
+- REST API integration using Fetch API.
+- Client-side routing with React Router.
+- JSON Server as a simulated backend.
+- Automated component and hook testing.
 
-## Expanding the Oxlint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React
+- JavaScript (ES6+)
+- Vite
+- React Router DOM
+- JSON Server
+- CSS3
+- Vitest
+- React Testing Library
+
+## Project Structure
+
+```text
+coffee-r-us/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   └── Navbar.jsx
+│   ├── hooks/
+│   │   ├── useProducts.js
+│   │   └── useProducts.test.jsx
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── Shop.jsx
+│   │   ├── Shop.test.jsx
+│   │   ├── AdminPortal.jsx
+│   │   └── AdminPortal.test.jsx
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── setupTests.js
+├── db.json
+├── package.json
+└── vite.config.js
+```
+
+## Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/muna343/coffee-r-us.git
+cd coffee-r-us
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Start the backend
+
+In one terminal, run:
+
+```bash
+npm run server
+```
+
+The JSON Server backend runs at:
+
+`http://localhost:3002`
+
+The products API is available at:
+
+`http://localhost:3002/products`
+
+### 4. Start the frontend
+
+Open a second terminal in the project directory and run:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed by Vite, usually:
+
+`http://localhost:5173`
+
+## Application Routes
+
+| Route | Description |
+|---|---|
+| `/` | Home page |
+| `/shop` | Browse and search coffee products |
+| `/admin` | Admin product management portal |
+
+## API Operations
+
+The application uses JSON Server to simulate backend functionality.
+
+| HTTP Method | Operation | Endpoint |
+|---|---|---|
+| GET | Fetch products | `/products` |
+| POST | Add a product | `/products` |
+| PATCH | Update a product | `/products/:id` |
+| DELETE | Delete a product | `/products/:id` |
+
+Product data is stored in `db.json`.
+
+## Running Tests
+
+Run the test suite using:
+
+```bash
+npm test
+```
+
+The tests cover:
+- Product fetching and error handling.
+- Adding, updating and deleting products.
+- Product display.
+- Product search.
+- Product filtering.
+
+## Production Build
+
+To create a production build, run:
+
+```bash
+npm run build
+```
+
+The generated production files are placed in the `dist/` directory.
+
+## Author
+
+Muna Hussein Maalim
+
+GitHub: [@muna343](https://github.com/muna343)
+
+## License
+
+This project was developed as part of a Software Engineering course project.
