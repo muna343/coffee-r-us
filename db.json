@@ -1,0 +1,45 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Arabica Coffee",
+      "description": "Smooth coffee with a rich aroma and balanced flavour.",
+      "origin": "Location 1",
+      "price": 850,
+      "image": "https://images.unsplash.com/photo-1559056199-641a0ac8b55e"
+    },
+    {
+      "id": "2",
+      "name": "Robusta Coffee",
+      "description": "Bold coffee with a strong taste and full body.",
+      "origin": "Location 2",
+      "price": 750,
+      "image": "https://images.unsplash.com/photo-1559525839-b184a4d698c7"
+    },
+    {
+      "id": "3",
+      "name": "Ethiopian Coffee",
+      "description": "Aromatic coffee with fruity and floral notes.",
+      "origin": "Location 3",
+      "price": 1200,
+      "image": "https://images.unsplash.com/photo-1447933601403-0c6688de566e"
+    },
+    {
+      "id": "4",
+      "name": "Colombian Coffee",
+      "description": "Rich, balanced coffee with a smooth finish.",
+      "origin": "Location 4",
+      "price": 1000,
+      "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd"
+    },
+    {
+      "name": "Muna's Special",
+      "description": "Rich Kenyan Coffee",
+      "origin": "Location 1",
+      "price": 1500,
+      "image": "",
+      "id": "qYhz8wrtK8Q"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
